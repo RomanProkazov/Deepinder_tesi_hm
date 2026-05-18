@@ -1,0 +1,14 @@
+# Ignore everything by default.
+*
+
+# Keep directories searchable so nested Python files can be included.
+!*/
+
+# Track only Python source files and this ignore file.
+!*.py
+!.gitignore
+
+# Always ignore Python caches and generated artifacts.
+__pycache__/
+*.py[cod]
+*$py.class
